@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.1.8](https://github.com/OctopusDeploy/create-nuget-package-action/compare/v4.1.7...v4.1.8) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump follow-redirects from 1.16.1 to 1.16.2 ([#343](https://github.com/OctopusDeploy/create-nuget-package-action/issues/343)) ([7f40267](https://github.com/OctopusDeploy/create-nuget-package-action/commit/7f402675b90dbfe05897a9c730c33f91ae1ac7a1))
+* **deps:** bump minimatch, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, typescript-eslint and @typescript-eslint/utils ([#345](https://github.com/OctopusDeploy/create-nuget-package-action/issues/345)) ([ccb1819](https://github.com/OctopusDeploy/create-nuget-package-action/commit/ccb1819cfc35d5477e9cfae0019761e50a62159c))
+
 ## [4.1.7](https://github.com/OctopusDeploy/create-nuget-package-action/compare/v4.1.6...v4.1.7) (2026-10-20)
 
 
